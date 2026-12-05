@@ -4,4 +4,9 @@
 <link rel="manifest" href="manifest.json"><meta name="theme-color" content="#1f7a4d">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="style.css"></head>
-<body><div id="app"></div><script src="app.js"></script></body></html>
+<body><div id="app"><p class="note">⏳ جاري التحميل…</p></div>
+<script>
+window.onerror=function(m,s,l){document.getElementById("app").innerHTML='<p class="late" style="direction:ltr;text-align:left">خطأ: '+m+' ('+(s||"").split("/").pop()+':'+l+')</p>'};
+</script>
+<script src="app.js" onerror="document.getElementById('app').innerHTML='<p class=late>تعذّر تحميل app.js — تأكد إنه مرفوع على GitHub بجانب index.html</p>'"></script>
+</body></html>
