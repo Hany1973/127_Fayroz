@@ -111,4 +111,4 @@ async function start(){
  boot();const c=localStorage.getItem("fd");if(c){try{D=JSON.parse(c);render()}catch(e){}}
  await load()}
 start();
-if("serviceWorker" in navigator&&!ADMIN)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));
+if("serviceWorker" in navigator&&!ADMIN)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
